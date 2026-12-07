@@ -1,6 +1,6 @@
 # Secure Parameters Problem Statement
 
-**Contributors:** @kurtisvg  
+**Contributors:** @kurtisvg, @anubhav756  
 **Last Updated:** Dec 7, 2026
 
 ## TL;DR
